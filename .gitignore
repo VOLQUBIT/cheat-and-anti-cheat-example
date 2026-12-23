@@ -1,0 +1,4 @@
+bin/
+obj/
+hypervisor/tpm-intercept/*.exe
+hypervisor/tpm-intercept/*.pdb

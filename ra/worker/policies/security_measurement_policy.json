@@ -1,0 +1,871 @@
+{
+  "vbs": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "hvci": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "dse": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "dmaProtection": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "testSigningDisabled": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "codeIntegrityDebugDisabled": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "kernelDebuggerDisabled": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "bootDebuggingDisabled": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "notSafeMode": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "notWinPE": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  "flightSigningNotEnabled": {
+    "allowedSrtmLogSha256": [
+      "8d47c9b74f6cee2cf80300dacd05f7fe83fe9ec2648d65e1da68269b68bce13e"
+    ],
+    "allowedPcr": {
+      "0": [
+        "0826c2442567490d1caa43c38fa1063df372815ea8fdd871b2fca1ddf10158f1"
+      ],
+      "1": [
+        "1f807ba8ddf362cc5f5d96ec2733a192e9df47a5e2ac61a638a7f81533884d96"
+      ],
+      "2": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "3": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "4": [
+        "e8d162aad0e31cb0b3fea67cab46dc0da91051302d6dbf1da501e9e6a1862c3a"
+      ],
+      "5": [
+        "5bc567c718b788ebf23ba8a538e51c2a4fe245d541671b900a3b702203e17fee"
+      ],
+      "6": [
+        "3d458cfe55cc03ea1f443f1562beec8df51c75e14a9fcf9a7234a13f198e7969"
+      ],
+      "7": [
+        "f53d7ecafca4a0472f31c78ac84822be85825eb1b1ab76bbe9ee641e4270dca0"
+      ],
+      "8": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "9": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "10": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "11": [
+        "0fe6e8f2110d5d53935c9e7d6f6bf722598b550595aabdc6e4fd2ecdf310f980"
+      ],
+      "12": [
+        "2457489ec9d47807cfb7903389e85b6bcd6cedc741433fb6d0a0966ba2ecb735"
+      ],
+      "13": [
+        "813184b890c0f61aaa1bd6f952f2968324f41e6a8cfdc56eaa991a99f9738794"
+      ],
+      "14": [
+        "cd0da7c648537fc81b9d8ca1f549bf0ce65af42c8763a5bb28ab8b4d4477671c"
+      ],
+      "15": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "16": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "17": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "18": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "19": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "20": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "21": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "22": [
+        "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ],
+      "23": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  }
+}

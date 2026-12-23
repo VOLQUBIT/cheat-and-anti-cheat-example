@@ -1,0 +1,20 @@
+{
+  "name": "anti-cheat-ra-volqubit",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-12-22",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "AZURE_TENANT_ID": "5515c06d-101d-4ead-ba1c-21a29d396b63",
+    "AZURE_CLIENT_ID": "92fefc30-4b3b-4754-acd3-16f308c2f1f8",
+    "AZURE_ATTESTATION_URL": "https://acdemoravolqubit.jpe.attest.azure.net",
+    "AZURE_POLICY_HASH": "E1QeemY-yjDwcZ6nZqqYEEwaguEAHXiriz-HYxPX2Ng",
+    "AZURE_ATTESTATION_API_VERSION": "2025-06-01"
+  },
+  "d1_databases": [
+    {
+      "binding": "RA_DB",
+      "database_name": "anti-cheat-ra-volqubit",
+      "database_id": "c1695798-339f-46a5-8a74-811f2b1344d5"
+    }
+  ]
+}
